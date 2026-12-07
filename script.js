@@ -1275,7 +1275,7 @@ $('#avatarBtn').addEventListener('click', e => {
   /* FORMSPREE: buat form di https://formspree.io (gratis), lalu salin ID-nya.
      Contoh endpoint "https://formspree.io/f/xyzabcde" -> ID-nya "xyzabcde".
      Selama masih bernilai placeholder, form otomatis memakai mailto: seperti sebelumnya. */
-  const FORMSPREE_ID = 'GANTI_DENGAN_ID_FORMSPREE';
+  const FORMSPREE_ID = 'mjywzlpn';
   const useFormspree = /^[a-z0-9]{6,}$/i.test(FORMSPREE_ID) && !/^GANTI/i.test(FORMSPREE_ID);
 
   const form = $('#contactForm'), err = $('#formError'), msg = $('#cMsg'), count = $('#cCount'), sendBtn = $('#sendBtn');
