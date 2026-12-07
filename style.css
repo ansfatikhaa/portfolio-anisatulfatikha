@@ -235,7 +235,7 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--accent) 45%,va
 .filter{border:1px solid var(--border);background:transparent;color:var(--muted);padding:8px 20px;border-radius:99px;font-weight:600;font-size:.84rem;cursor:pointer;font-family:inherit;transition:.25s}
 .filter:hover{color:var(--text);border-color:color-mix(in srgb,var(--text) 35%,transparent)}
 .filter.active{background:var(--text);color:var(--bg);border-color:var(--text)}
-.chip-cloud{display:flex;flex-wrap:wrap;gap:10px;min-height:120px}
+.chip-cloud{display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;gap:10px;min-height:120px}
 .skill-chip{display:inline-flex;flex-direction:column;padding:11px 22px;border-radius:99px;background:var(--surface);border:1px solid var(--border);font-weight:600;font-size:.95rem;line-height:1.3;cursor:default;transition:transform .3s var(--ease),background .25s,color .25s,border-color .25s,box-shadow .3s;animation:pop .5s var(--ease) backwards}
 .skill-chip:hover{background:linear-gradient(110deg,var(--accent),var(--accent2));color:#fff;border-color:transparent;transform:translateY(-3px);box-shadow:0 14px 26px -14px color-mix(in srgb,var(--accent) 80%,transparent)}
 .skill-chip small{display:block;font-family:var(--mono);font-weight:400;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
@@ -531,7 +531,7 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--accent) 45%,va
 @media(max-width:860px){
   .hero{padding:120px 0 90px}
   .hero-grid,.about-grid,.edu-grid,.contact-wrap{grid-template-columns:1fr;gap:44px}
-  .hero-card{order:-1;max-width:420px;margin-inline:auto;width:100%}
+  .hero-card{max-width:420px;margin-inline:auto;width:100%}
   .section{padding:84px 0}
   .title{margin-bottom:34px}
   .burger{display:grid}
