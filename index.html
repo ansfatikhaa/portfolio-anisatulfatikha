@@ -8,15 +8,15 @@
   <meta name="theme-color" content="#d4477c" />
 
   <!-- Preview saat link dibagikan (WhatsApp, LinkedIn, dll).
-       PENTING: og:image & og:url harus URL ABSOLUT. Ganti GANTI-DOMAIN-KAMU.com
-       dengan alamat web kamu setelah di-deploy (mis. https://anisatul.github.io/portfolio). -->
+       og:image & og:url harus URL ABSOLUT. Di bawah dipakai alamat GitHub Pages
+       (username/nama-repo). Kalau nama repo-nya beda, ganti bagian "portfolio-anisatulfatikha". -->
   <meta property="og:title" content="Anisatul Fatikha | Fullstack Developer" />
   <meta property="og:description" content="Fullstack Developer & System Analyst. React.js, Spring Boot, ASP.NET, SQL." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:site_name" content="Anisatul Fatikha" />
-  <meta property="og:url" content="https://GANTI-DOMAIN-KAMU.com/" />
-  <meta property="og:image" content="https://GANTI-DOMAIN-KAMU.com/assets/og-image.jpg" />
+  <meta property="og:url" content="https://ansfatikhaa.github.io/portfolio-anisatulfatikha/" />
+  <meta property="og:image" content="https://ansfatikhaa.github.io/portfolio-anisatulfatikha/assets/og-image.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Anisatul Fatikha | Fullstack Developer" />
   <meta name="twitter:description" content="Fullstack Developer & System Analyst. React.js, Spring Boot, ASP.NET, SQL." />
-  <meta name="twitter:image" content="https://GANTI-DOMAIN-KAMU.com/assets/og-image.jpg" />
+  <meta name="twitter:image" content="https://ansfatikhaa.github.io/portfolio-anisatulfatikha/assets/og-image.jpg" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -83,9 +83,9 @@
         </div>
 
         <div class="hero-card tilt reveal">
-          <!-- Foto: assets/image/anisa.jfif (jika gagal dimuat, otomatis mencoba anisa.jpg) -->
+          <!-- Foto: assets/image/anisa.webp -->
           <span class="status"><i></i>Terbuka untuk kolaborasi</span>
-          <button class="avatar" id="avatarBtn" type="button" aria-label="Foto Anisatul Fatikha, klik untuk kejutan"><img id="avatarImg" src="assets/image/anisa.jfif" alt="" width="172" height="204" decoding="async" fetchpriority="high"></button>
+          <button class="avatar" id="avatarBtn" type="button" aria-label="Foto Anisatul Fatikha, klik untuk kejutan"><img id="avatarImg" src="assets/image/anisa.webp" alt="" width="172" height="204" decoding="async" fetchpriority="high"></button>
           <p class="avatar-hint">psst, klik avatar-nya ✦</p>
           <p class="hero-card-title">System Analyst &amp; Developer</p>
           <p class="hero-card-sub">PT Astra Honda Motor · Jakarta</p>
@@ -203,12 +203,12 @@
           </div>
         </div>
 
-        <!-- MOMEN WISUDA: foto ada di assets/image/wisuda.jpeg -->
+        <!-- MOMEN WISUDA: foto ada di assets/image/wisuda.webp -->
         <div class="grad-moment reveal" id="gradMoment">
           <div class="pol-stack">
-            <button class="polaroid" id="polaroid" type="button" data-photo="assets/image/wisuda.jpeg" data-caption="Wisuda D3 · Politeknik Astra" aria-label="Perbesar foto wisuda">
+            <button class="polaroid" id="polaroid" type="button" data-photo="assets/image/wisuda.webp" data-caption="Wisuda D3 · Politeknik Astra" aria-label="Perbesar foto wisuda">
               <span class="tape" aria-hidden="true"></span>
-              <img src="assets/image/wisuda.jpeg" alt="" loading="lazy" decoding="async">
+              <img src="assets/image/wisuda.webp" alt="" loading="lazy" decoding="async">
               <span class="pol-cap">Wisuda D3 · Politeknik Astra</span>
             </button>
           </div>
@@ -331,7 +331,7 @@
     <div class="lb-inner" role="dialog" aria-modal="true" aria-label="Pratinjau gambar">
       <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Sebelumnya">‹</button>
       <figure class="lb-fig">
-        <img id="lbImg" src="" alt="" decoding="async">
+        <img id="lbImg" alt="" decoding="async">
         <figcaption id="lbCap"></figcaption>
       </figure>
       <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Berikutnya">›</button>
