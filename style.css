@@ -251,6 +251,9 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--accent) 45%,va
 .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.05));pointer-events:none}
 .thumb svg,.modal-thumb svg{width:100%;height:100%;display:block}
 .thumb svg{transition:transform .8s var(--ease)}
+.thumb img,.modal-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.thumb img{transition:transform .8s var(--ease)}
+.project:hover .thumb img{transform:scale(1.05)}
 .project:hover .thumb svg{transform:scale(1.05)}
 .p-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
 .p-body h3{font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.022em;line-height:1.25}
@@ -289,6 +292,8 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--accent) 45%,va
 .shot:hover,.shot:focus-visible{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:color-mix(in srgb,var(--accent) 45%,var(--border));outline:none}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .5s var(--ease)}
 .shot:hover img{transform:scale(1.06)}
+.shots-grid.portrait{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+.shots-grid.portrait .shot{aspect-ratio:626/1376}
 .shot-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 7px;font-family:var(--mono);font-size:.62rem;letter-spacing:.03em;color:#fff;text-align:left;line-height:1.3;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
 .shot:hover .shot-cap,.shot:focus-visible .shot-cap{opacity:1;transform:none}
 

@@ -91,71 +91,31 @@ const ART = {
     <text x="16" y="44" font-size="16" fill="#fff" opacity=".85">✦</text><text x="292" y="150" font-size="14" fill="#fff" opacity=".85">✦</text>
   </svg>`,
 
-  ahm: `<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="22" y="18" width="86" height="42" rx="10" fill="#fff" opacity=".95"/>
-    <text x="65" y="43" font-size="12" font-weight="700" text-anchor="middle" fill="#a8788c" font-family="sans-serif">Sistem Lama</text>
-    <line class="flow" x1="112" y1="39" x2="170" y2="39" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="170,32 182,39 170,46" fill="#fff"/>
-    <rect x="186" y="18" width="112" height="42" rx="10" fill="#fff"/>
-    <text x="242" y="43" font-size="12" font-weight="800" text-anchor="middle" fill="var(--accent)" font-family="sans-serif">Spring Boot</text>
-    <rect x="22" y="72" width="276" height="84" rx="10" fill="#fff" opacity=".96"/>
-    <rect x="22" y="72" width="276" height="20" rx="10" fill="var(--accent)" opacity=".18"/>
-    <rect x="34" y="79" width="50" height="6" rx="3" fill="var(--accent)"/><rect x="120" y="79" width="40" height="6" rx="3" fill="var(--accent)"/><rect x="200" y="79" width="40" height="6" rx="3" fill="var(--accent)"/>
-    <g fill="#e9d4de">
-      <rect x="34" y="100" width="64" height="5" rx="2.5"/><rect x="120" y="100" width="50" height="5" rx="2.5"/><rect x="200" y="100" width="56" height="5" rx="2.5"/>
-      <rect x="34" y="120" width="54" height="5" rx="2.5"/><rect x="120" y="120" width="60" height="5" rx="2.5"/><rect x="200" y="120" width="44" height="5" rx="2.5"/>
-      <rect x="34" y="140" width="70" height="5" rx="2.5"/><rect x="120" y="140" width="44" height="5" rx="2.5"/><rect x="200" y="140" width="60" height="5" rx="2.5"/>
-    </g>
-    <g fill="#7bd8a8">
-      <circle cx="278" cy="103" r="6"/><circle cx="278" cy="123" r="6"/><circle cx="278" cy="143" r="6"/>
-    </g>
-    <g stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M275,103 l2.5,2.5 l4.5,-5"/><path d="M275,123 l2.5,2.5 l4.5,-5"/><path d="M275,143 l2.5,2.5 l4.5,-5"/>
-    </g>
+  cbu: `<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="34" y="16" width="252" height="138" rx="12" fill="#fff" opacity=".97"/>
+    <text x="50" y="40" font-size="12" font-weight="800" fill="var(--accent)" font-family="sans-serif">CBU vs No TPT</text>
+    <line x1="50" y1="136" x2="270" y2="136" stroke="#e9d4de" stroke-width="2"/>
+    <g fill="var(--accent)"><rect x="60" y="72" width="18" height="64" rx="3"/><rect x="116" y="58" width="18" height="78" rx="3"/><rect x="172" y="86" width="18" height="50" rx="3"/><rect x="228" y="66" width="18" height="70" rx="3"/></g>
+    <g fill="var(--accent2)"><rect x="82" y="84" width="18" height="52" rx="3"/><rect x="138" y="70" width="18" height="66" rx="3"/><rect x="194" y="92" width="18" height="44" rx="3"/><rect x="250" y="80" width="18" height="56" rx="3"/></g>
   </svg>`,
 
-  sap: `<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <text x="160" y="26" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" font-family="sans-serif" opacity=".9">ECC → S/4HANA</text>
-    <rect x="18" y="58" width="88" height="56" rx="12" fill="#fff" opacity=".96"/>
-    <text x="62" y="92" font-size="13" font-weight="800" text-anchor="middle" fill="#8a6bb5" font-family="sans-serif">SAP ECC</text>
-    <rect x="214" y="58" width="88" height="56" rx="12" fill="#fff"/>
-    <text x="258" y="92" font-size="13" font-weight="800" text-anchor="middle" fill="var(--accent)" font-family="sans-serif">S/4HANA</text>
-    <line class="flow" x1="106" y1="86" x2="132" y2="86" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-    <line class="flow" x1="188" y1="86" x2="214" y2="86" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="160" cy="86" r="27" fill="#fff"/>
-    <text x="160" y="91" font-size="14" font-weight="800" text-anchor="middle" fill="var(--accent)" font-family="sans-serif">API</text>
-    <circle r="4.5" fill="#fff"><animateMotion dur="1.8s" repeatCount="indefinite" path="M106,70 L214,70"/></circle>
-    <circle r="4.5" fill="#fff" opacity=".8"><animateMotion dur="2.2s" repeatCount="indefinite" path="M106,104 L214,104"/></circle>
-    <ellipse cx="62" cy="142" rx="22" ry="7" fill="#fff" opacity=".85"/><rect x="40" y="130" width="44" height="12" fill="#fff" opacity=".85"/><ellipse cx="62" cy="130" rx="22" ry="7" fill="#fff"/>
-    <ellipse cx="258" cy="142" rx="22" ry="7" fill="#fff" opacity=".85"/><rect x="236" y="130" width="44" height="12" fill="#fff" opacity=".85"/><ellipse cx="258" cy="130" rx="22" ry="7" fill="#fff"/>
-    <text x="160" y="150" font-size="10" fill="#fff" text-anchor="middle" font-family="sans-serif" opacity=".9">data tetap mengalir ✦</text>
-  </svg>`,
-
-  db: `<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="22" y="16" width="276" height="138" rx="12" fill="#fff" opacity=".97"/>
-    <rect x="34" y="28" width="252" height="22" rx="6" fill="#2c1d33"/>
-    <text x="44" y="43" font-size="10" fill="#ffc7e0" font-family="monospace">SELECT ... FROM ... JOIN ...</text>
-    <text x="34" y="74" font-size="9.5" font-weight="700" fill="#a8788c" font-family="sans-serif">Sebelum</text>
-    <rect x="92" y="66" width="190" height="11" rx="5.5" fill="#f4c2d3"/>
-    <text x="34" y="98" font-size="9.5" font-weight="700" fill="#a8788c" font-family="sans-serif">Sesudah</text>
-    <rect x="92" y="90" width="190" height="11" rx="5.5" fill="var(--accent)">
-      <animate attributeName="width" values="190;70;70;190" keyTimes="0;.4;.85;1" dur="4s" repeatCount="indefinite"/>
-    </rect>
-    <text x="286" y="100" font-size="15" text-anchor="end">⚡</text>
-    <rect x="34" y="118" width="62" height="20" rx="10" fill="var(--accent2)"/>
-    <text x="65" y="132" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">RCA ✓</text>
-    <rect x="104" y="118" width="62" height="20" rx="10" fill="var(--accent)" opacity=".85"/>
-    <text x="135" y="132" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">Tuning ✓</text>
+  reject: `<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="96" y="100" width="128" height="50" rx="10" fill="#fff" opacity=".85"/>
+    <rect x="112" y="16" width="96" height="112" rx="8" fill="#fff"/>
+    <text x="160" y="40" font-size="11" font-weight="800" text-anchor="middle" fill="var(--accent)" font-family="sans-serif">REJECT CARD</text>
+    <g fill="#e9d4de"><rect x="126" y="52" width="68" height="5" rx="2.5"/><rect x="126" y="65" width="50" height="5" rx="2.5"/><rect x="126" y="78" width="60" height="5" rx="2.5"/></g>
+    <g fill="#2c1d33"><rect x="126" y="96" width="3" height="20"/><rect x="132" y="96" width="6" height="20"/><rect x="142" y="96" width="2" height="20"/><rect x="148" y="96" width="5" height="20"/><rect x="157" y="96" width="3" height="20"/><rect x="164" y="96" width="7" height="20"/><rect x="175" y="96" width="2" height="20"/><rect x="181" y="96" width="4" height="20"/><rect x="189" y="96" width="5" height="20"/></g>
+    <rect x="88" y="124" width="144" height="12" rx="6" fill="#2c1d33"/>
   </svg>`
 };
 
 /* ---------- Proyek ---------- */
 const PROJECTS = [
   {
-    id: 'ecourse', cat: 'Web App', grad: 'g1', art: 'ecourse',
+    id: 'ecourse', cat: 'Web', grad: 'g1', art: 'ecourse',
     title: 'E-Course System Politeknik Astra',
     role: 'Full-stack Developer & Analyst',
-    period: 'Jan - Jul 2025 · Proyek akhir D3',
+    period: 'Jan - Jun 2025 · Magang & proyek akhir D3',
     short: 'Aplikasi e-learning publik untuk menelusuri dan mendaftar kursus pelatihan secara online.',
     desc: 'Aplikasi e-learning/pelatihan publik yang dibangun dari nol untuk Politeknik Astra, sekaligus menjadi proyek akhir D3. Pengguna dapat menelusuri program pelatihan dan mendaftar secara online.',
     points: [
@@ -206,52 +166,144 @@ const PROJECTS = [
     ]
   },
   {
-    id: 'ahm', cat: 'Enterprise', grad: 'g2', art: 'ahm',
-    title: 'Migrasi Aplikasi Enterprise AHM',
+    id: 'cbu', cat: 'Web', grad: 'g2', art: 'cbu',
+    title: 'Monitoring CBU vs No TPT',
     role: 'System Analyst & Developer',
-    period: 'Mei - Okt 2024 · Project based (hybrid)',
-    short: 'Migrasi aplikasi Monitoring CBU vs No TPT dan Print Rejection Card ke Java Spring Boot.',
-    desc: 'Proyek migrasi dua aplikasi internal di PT Astra Honda Motor ke arsitektur Java Spring Boot, disertai pembaruan dokumentasi agar selaras dengan sistem baru.',
+    period: 'Sep - Okt 2024 · PT Astra Honda Motor',
+    short: 'Aplikasi web untuk memantau data unit CBU terhadap No TPT di PT Astra Honda Motor.',
+    desc: 'Aplikasi web internal yang membantu tim di PT Astra Honda Motor memantau dan mencocokkan data unit CBU dengan No TPT, sehingga selisih data lebih cepat ditemukan.',
     points: [
-      'Migrasi aplikasi Monitoring CBU vs No TPT ke Java Spring Boot.',
-      'Migrasi aplikasi Print Rejection Card ke Java Spring Boot.',
-      'Memetakan alur dan fungsi aplikasi lama agar berjalan sama di sistem baru.',
-      'Memperbarui dokumentasi teknis agar mencerminkan sistem hasil migrasi, mendukung pengujian QA dan serah terima operasional.'
+      'Menganalisis alur monitoring dan kebutuhan pengguna.',
+      'Mengembangkan halaman pencarian, filter, dan ringkasan data.',
+      'Menyusun dokumentasi teknis untuk serah terima.'
     ],
-    stack: ['Java Spring Boot','Oracle','Git','Jenkins'],
-    links: []
+    stack: ['Java Spring Boot','Oracle','Git'],
+    links: [],
+    internal: true
   },
   {
-    id: 'sap', cat: 'Enterprise', grad: 'g3', art: 'sap',
-    title: 'Integrasi API: SAP ECC ke S/4HANA',
-    role: 'System Analyst & Developer',
-    period: 'Sep 2025 - Sekarang',
-    short: 'Dukungan pekerjaan API pada migrasi SAP agar aliran data antar sistem tetap lancar.',
-    desc: 'Bagian dari program migrasi SAP ECC ke SAP S/4HANA di lingkungan enterprise Astra Honda Motor, dengan fokus pada integrasi antar sistem lewat API.',
+    id: 'healthu', cat: 'Mobile', grad: 'g1', cover: 'assets/image/healthu/cover.webp',
+    title: 'HealthU: Layanan Kesehatan Kampus',
+    role: 'System Designer & Android Developer',
+    period: 'Jun - Jul 2024',
+    short: 'Aplikasi Android untuk memudahkan mahasiswa dan staf mengakses layanan kesehatan kampus.',
+    desc: 'HealthU adalah aplikasi mobile untuk layanan kesehatan kampus. Pengguna dapat membuat janji dengan dokter, membaca artikel kesehatan, dan melihat jadwal secara real-time.',
     points: [
-      'Mendukung pekerjaan terkait API pada integrasi antar sistem.',
-      'Memastikan aliran data antar sistem tetap konsisten selama dan setelah migrasi.',
-      'Menguji endpoint API menggunakan Postman.',
-      'Berkolaborasi dengan stakeholder bisnis dan korporat serta menjaga dokumentasi teknis.'
+      'Merancang alur sistem aplikasi.',
+      'Mengembangkan aplikasi Android dengan Java Native.',
+      'Memakai Firebase untuk autentikasi dan database.',
+      'Membuat fitur janji dokter, artikel kesehatan, dan pengelolaan jadwal.'
     ],
-    stack: ['REST API','SAP ECC','SAP S/4HANA','Postman'],
-    links: []
+    stack: ['Android (Java)','Firebase Auth','Firebase Database'],
+    links: [],
+    portrait: true,
+    shotsBase: 'assets/image/',
+    shots: [
+      { f: 'healthu/splash.webp', t: 'Splash Screen' },
+      { f: 'healthu/login.webp', t: 'Login' },
+      { f: 'healthu/register.webp', t: 'Register' },
+      { f: 'healthu/home.webp', t: 'Home' },
+      { f: 'healthu/doctors.webp', t: 'Daftar Dokter' },
+      { f: 'healthu/doctor-detail.webp', t: 'Detail Dokter' },
+      { f: 'healthu/profile.webp', t: 'Profil' }
+    ]
   },
   {
-    id: 'db', cat: 'Database', grad: 'g4', art: 'db',
-    title: 'Optimasi Query & Root Cause Analysis',
+    id: 'reject', cat: 'Web', grad: 'g3', art: 'reject',
+    title: 'Print Rejection Card System',
     role: 'System Analyst & Developer',
-    period: 'Sep 2025 - Sekarang',
-    short: 'Tuning query SQL/PL-SQL dan analisis akar masalah untuk sistem produksi yang lebih stabil.',
-    desc: 'Pekerjaan berkelanjutan menjaga performa dan keandalan aplikasi produksi: mengoptimalkan query dan menelusuri akar masalah dari isu yang berulang.',
+    period: 'Mei - Jul 2024 · PT Astra Honda Motor',
+    short: 'Aplikasi web untuk membuat dan mencetak kartu reject di PT Astra Honda Motor.',
+    desc: 'Aplikasi web internal untuk mencatat part yang di-reject lalu mencetak kartunya, supaya data lebih rapi dan mudah ditelusuri.',
     points: [
-      'Optimasi dan tuning query SQL serta PL/SQL untuk meningkatkan efisiensi dan waktu respons sistem.',
-      'Root cause analysis pada masalah aplikasi yang berulang, lalu menerapkan perbaikan permanen untuk mengurangi downtime.',
-      'Pengujian terstruktur UT, SIT, QAT, dan UAT agar cacat terdeteksi lebih awal.',
-      'Bekerja di atas Oracle, SQL Server, dan MySQL.'
+      'Menganalisis proses pencatatan reject yang berjalan.',
+      'Mengembangkan form input, riwayat, dan cetak kartu.',
+      'Melakukan pengujian bersama pengguna.'
     ],
-    stack: ['SQL','PL/SQL','Oracle','SQL Server','MySQL'],
-    links: []
+    stack: ['Java Spring Boot','Oracle','Git'],
+    links: [],
+    internal: true
+  },
+  {
+    id: 'atk', cat: 'Web', grad: 'g4', cover: 'assets/image/atk/dashboard.webp',
+    title: 'Manajemen Toko Alat Tulis Kantor',
+    role: 'Front-end Developer (tim)',
+    period: 'Apr 2024 · Mini project',
+    short: 'Aplikasi web untuk mengelola barang, karyawan, dan transaksi penjualan toko ATK.',
+    desc: 'Mini project kelompok berupa aplikasi manajemen toko alat tulis kantor dengan dashboard pendapatan, data master, transaksi penjualan, dan riwayatnya.',
+    points: [
+      'Mengembangkan front-end dengan React.js.',
+      'Menghubungkan front-end dengan API Java Spring.',
+      'Membuat halaman dashboard, data ATK, transaksi, dan riwayat penjualan.'
+    ],
+    stack: ['React.js','Java Spring','SQL Server'],
+    links: [['Front-End','https://github.com/ansfatikhaa/MINIPROJECT_KELOMPOK3_ATK'],['Back-End','https://github.com/rizkymuliap/JavaSpring_ATK_KEL03']],
+    shotsBase: 'assets/image/',
+    shots: [
+      { f: 'atk/dashboard.webp', t: 'Dashboard' },
+      { f: 'atk/data-atk.webp', t: 'Data ATK' },
+      { f: 'atk/transaksi.webp', t: 'Transaksi Penjualan' },
+      { f: 'atk/riwayat.webp', t: 'Riwayat Transaksi' }
+    ]
+  },
+  {
+    id: 'bnsp', cat: 'Web', grad: 'g2', cover: 'assets/image/bnsp/dashboard.webp',
+    title: 'Rekapitulasi Sertifikasi BNSP',
+    role: 'Web Developer',
+    period: 'Des 2023 - Jan 2024 · Politeknik Astra',
+    short: 'Aplikasi web untuk mengotomatisasi pengelolaan sertifikasi BNSP di Politeknik Astra.',
+    desc: 'Aplikasi web untuk merekap peserta sertifikasi BNSP per tahun dan program studi, lengkap dengan grafik dan ekspor data.',
+    points: [
+      'Membangun aplikasi dengan PHP, Laravel, dan MySQL.',
+      'Membuat dashboard grafik peserta per program studi.',
+      'Mengelola data skema sertifikasi dan pengguna.'
+    ],
+    stack: ['PHP','Laravel','MySQL'],
+    links: [['Source Code','https://github.com/ansfatikhaa/REKAPITULASI_SERTIFIKASI_BNSP']],
+    shotsBase: 'assets/image/',
+    shots: [
+      { f: 'bnsp/dashboard.webp', t: 'Dashboard' }
+    ]
+  },
+  {
+    id: 'resto', cat: 'Desktop', grad: 'g4', cover: 'assets/image/resto/login.webp',
+    title: 'Manajemen Restoran',
+    role: 'Desktop Developer',
+    period: 'Jun - Agu 2023',
+    short: 'Aplikasi desktop untuk mengelola operasional restoran Jepang, dari pesanan sampai transaksi.',
+    desc: 'Aplikasi desktop untuk manajemen dan operasional restoran: pelanggan, pesanan, transaksi, membership, voucher, dan reward.',
+    points: [
+      'Mengembangkan antarmuka dengan JavaFX.',
+      'Menyimpan data menu dan transaksi di SQL Server.',
+      'Membuat alur pemesanan dengan keranjang menu.'
+    ],
+    stack: ['JavaFX','Java','SQL Server'],
+    links: [],
+    shotsBase: 'assets/image/',
+    shots: [
+      { f: 'resto/login.webp', t: 'Login' },
+      { f: 'resto/order.webp', t: 'Pemesanan Menu' }
+    ]
+  },
+  {
+    id: 'bengkel', cat: 'Desktop', grad: 'g3', cover: 'assets/image/bengkel/dashboard.webp',
+    title: 'Manajemen Bengkel',
+    role: 'VBA Developer',
+    period: 'Des 2022 - Jan 2023',
+    short: 'Aplikasi berbasis Excel VBA untuk penjualan, kendaraan, stok, dan laporan bengkel.',
+    desc: 'Aplikasi manajemen bengkel dengan VBA di Excel untuk merapikan proses penjualan, pengelolaan kendaraan, pelacakan stok, dan pelaporan.',
+    points: [
+      'Membuat form input data karyawan, anggota, dan barang.',
+      'Menyusun dashboard ringkasan dan grafik stok.',
+      'Menyediakan laporan transaksi.'
+    ],
+    stack: ['Excel','VBA'],
+    links: [],
+    shotsBase: 'assets/image/',
+    shots: [
+      { f: 'bengkel/dashboard.webp', t: 'Dashboard' },
+      { f: 'bengkel/karyawan.webp', t: 'Data Karyawan' }
+    ]
   }
 ];
 
@@ -578,6 +630,69 @@ Object.assign(EN, {
   'Bola benang dilempar! 🧶 Mochi mau main… (bola bisa diseret)':'Yarn ball thrown! 🧶 Mochi wants to play… (you can drag the ball)','Bola benang disimpan 🧶':'Yarn ball put away 🧶',
   'Animasi dikurangi di perangkatmu, jadi Mochi diam saja 🧶':'Reduced motion is on for your device, so Mochi stays still 🧶',
   'Bola benang! 🧶':'Yarn ball! 🧶','Capek ah~ 😮‍💨':'Tired~ 😮‍💨','terkam!':'pounce!','hehe 🧶':'hehe 🧶','dapet! 🧶':'got it! 🧶','prrr 🧶':'prrr 🧶'
+});
+/* Terjemahan data proyek */
+Object.assign(EN, {
+  'Monitoring CBU vs No TPT':'CBU vs No TPT Monitoring',
+  'Sep - Okt 2024 · PT Astra Honda Motor':'Sep - Oct 2024 · PT Astra Honda Motor',
+  'Aplikasi web untuk memantau data unit CBU terhadap No TPT di PT Astra Honda Motor.':'A web application for monitoring CBU unit data against TPT numbers at PT Astra Honda Motor.',
+  'Aplikasi web internal yang membantu tim di PT Astra Honda Motor memantau dan mencocokkan data unit CBU dengan No TPT, sehingga selisih data lebih cepat ditemukan.':'An internal web application that helps a PT Astra Honda Motor team monitor and match CBU unit data with TPT numbers, so discrepancies are found sooner.',
+  'Menganalisis alur monitoring dan kebutuhan pengguna.':'Analyzed the monitoring flow and user needs.',
+  'Mengembangkan halaman pencarian, filter, dan ringkasan data.':'Developed search, filter, and data summary pages.',
+  'Menyusun dokumentasi teknis untuk serah terima.':'Wrote technical documentation for handover.',
+  'HealthU: Layanan Kesehatan Kampus':'HealthU: Campus Healthcare',
+  'Aplikasi Android untuk memudahkan mahasiswa dan staf mengakses layanan kesehatan kampus.':'An Android app that makes campus healthcare easier to access for students and staff.',
+  'HealthU adalah aplikasi mobile untuk layanan kesehatan kampus. Pengguna dapat membuat janji dengan dokter, membaca artikel kesehatan, dan melihat jadwal secara real-time.':'HealthU is a mobile app for campus healthcare. Users can book doctor appointments, read health articles, and check schedules in real time.',
+  'Merancang alur sistem aplikasi.':'Designed the system flow.',
+  'Mengembangkan aplikasi Android dengan Java Native.':'Developed the Android app in native Java.',
+  'Memakai Firebase untuk autentikasi dan database.':'Used Firebase for authentication and the database.',
+  'Membuat fitur janji dokter, artikel kesehatan, dan pengelolaan jadwal.':'Built doctor appointments, health articles, and schedule management.',
+  'Daftar Dokter':'Doctor List',
+  'Detail Dokter':'Doctor Detail',
+  'Profil':'Profile',
+  'Mei - Jul 2024 · PT Astra Honda Motor':'May - Jul 2024 · PT Astra Honda Motor',
+  'Aplikasi web untuk membuat dan mencetak kartu reject di PT Astra Honda Motor.':'A web application for creating and printing rejection cards at PT Astra Honda Motor.',
+  'Aplikasi web internal untuk mencatat part yang di-reject lalu mencetak kartunya, supaya data lebih rapi dan mudah ditelusuri.':'An internal web application for recording rejected parts and printing their cards, keeping data tidy and traceable.',
+  'Menganalisis proses pencatatan reject yang berjalan.':'Analyzed the existing rejection recording process.',
+  'Mengembangkan form input, riwayat, dan cetak kartu.':'Developed the input form, history, and card printing.',
+  'Melakukan pengujian bersama pengguna.':'Tested the application with users.',
+  'Manajemen Toko Alat Tulis Kantor':'Office Supplies Store Management',
+  'Front-end Developer (tim)':'Front-end Developer (team)',
+  'Aplikasi web untuk mengelola barang, karyawan, dan transaksi penjualan toko ATK.':'A web application for managing items, employees, and sales at an office supplies store.',
+  'Mini project kelompok berupa aplikasi manajemen toko alat tulis kantor dengan dashboard pendapatan, data master, transaksi penjualan, dan riwayatnya.':'A team mini project: office supplies store management with a revenue dashboard, master data, sales transactions, and history.',
+  'Mengembangkan front-end dengan React.js.':'Developed the front-end with React.js.',
+  'Menghubungkan front-end dengan API Java Spring.':'Connected the front-end to a Java Spring API.',
+  'Membuat halaman dashboard, data ATK, transaksi, dan riwayat penjualan.':'Built the dashboard, item data, transaction, and sales history pages.',
+  'Data ATK':'Item Data',
+  'Transaksi Penjualan':'Sales Transaction',
+  'Riwayat Transaksi':'Transaction History',
+  'Rekapitulasi Sertifikasi BNSP':'BNSP Certification Recapitulation',
+  'Des 2023 - Jan 2024 · Politeknik Astra':'Dec 2023 - Jan 2024 · Astra Polytechnic',
+  'Aplikasi web untuk mengotomatisasi pengelolaan sertifikasi BNSP di Politeknik Astra.':'A web application that automates BNSP certification management at Astra Polytechnic.',
+  'Aplikasi web untuk merekap peserta sertifikasi BNSP per tahun dan program studi, lengkap dengan grafik dan ekspor data.':'A web application that summarizes BNSP certification participants by year and study program, with charts and data export.',
+  'Membangun aplikasi dengan PHP, Laravel, dan MySQL.':'Built the application with PHP, Laravel, and MySQL.',
+  'Membuat dashboard grafik peserta per program studi.':'Created a chart dashboard of participants per study program.',
+  'Mengelola data skema sertifikasi dan pengguna.':'Managed certification scheme and user data.',
+  'Manajemen Restoran':'Restaurant Management',
+  'Jun - Agu 2023':'Jun - Aug 2023',
+  'Aplikasi desktop untuk mengelola operasional restoran Jepang, dari pesanan sampai transaksi.':'A desktop application for running a Japanese restaurant, from orders to transactions.',
+  'Aplikasi desktop untuk manajemen dan operasional restoran: pelanggan, pesanan, transaksi, membership, voucher, dan reward.':'A desktop application for restaurant management and operations: customers, orders, transactions, membership, vouchers, and rewards.',
+  'Mengembangkan antarmuka dengan JavaFX.':'Developed the interface with JavaFX.',
+  'Menyimpan data menu dan transaksi di SQL Server.':'Stored menu and transaction data in SQL Server.',
+  'Membuat alur pemesanan dengan keranjang menu.':'Built the ordering flow with a menu cart.',
+  'Pemesanan Menu':'Menu Ordering',
+  'Manajemen Bengkel':'Workshop Management',
+  'Des 2022 - Jan 2023':'Dec 2022 - Jan 2023',
+  'Aplikasi berbasis Excel VBA untuk penjualan, kendaraan, stok, dan laporan bengkel.':'An Excel VBA application for workshop sales, vehicles, stock, and reports.',
+  'Aplikasi manajemen bengkel dengan VBA di Excel untuk merapikan proses penjualan, pengelolaan kendaraan, pelacakan stok, dan pelaporan.':'A workshop management application built with VBA in Excel to streamline sales, vehicle management, inventory tracking, and reporting.',
+  'Membuat form input data karyawan, anggota, dan barang.':'Created input forms for employees, members, and items.',
+  'Menyusun dashboard ringkasan dan grafik stok.':'Built a summary dashboard and stock charts.',
+  'Menyediakan laporan transaksi.':'Provided transaction reports.',
+  'Data Karyawan':'Employee Data',
+  'Tautan kode belum tersedia.':'Source code link is not available yet.',
+  'Tampilan Aplikasi':'Application Screens',
+  'Klik gambar untuk memperbesar.':'Click an image to enlarge.',
+  'Jan - Jun 2025 · Magang & proyek akhir D3':'Jan - Jun 2025 · Internship & Diploma final project'
 });
 const ENN = {};
 Object.keys(EN).forEach(k => { ENN[k.replace(/\s+/g, ' ').trim()] = EN[k]; });
@@ -984,9 +1099,14 @@ $('#avatarBtn').addEventListener('click', e => {
   const cats = ['Semua', ...new Set(PROJECTS.map(p => p.cat))];
   let active = 'Semua', lastFocus = null;
 
+  function visual(p) {
+    // screenshot kalau ada, selain itu ilustrasi SVG
+    return p.cover ? '<img src="' + p.cover + '" alt="" loading="lazy" decoding="async">' : trHTML(ART[p.art]);
+  }
+
   function openModal(p) {
     lastFocus = document.activeElement;
-    const th = $('#mThumb'); th.className = 'modal-thumb ' + p.grad; th.innerHTML = trHTML(ART[p.art]); // ART = konstanta SVG milik sendiri
+    const th = $('#mThumb'); th.className = 'modal-thumb ' + p.grad; th.innerHTML = visual(p); // konten dari data sendiri
     $('#mRole').textContent = tr(p.role); $('#mPeriod').textContent = tr(p.period);
     $('#mTitle').textContent = tr(p.title); $('#mDesc').textContent = tr(p.desc);
     const list = $('#mList'); list.replaceChildren();
@@ -998,7 +1118,7 @@ $('#avatarBtn').addEventListener('click', e => {
     if (p.links.length) {
       p.links.forEach(([label, href]) => { const a = mk('a', '', label + ' ↗'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; ln.append(a); });
     } else {
-      ln.append(mk('span', 'muted', 'Proyek internal perusahaan, kode tidak dipublikasikan.'));
+      ln.append(mk('span', 'muted', p.internal ? 'Proyek internal perusahaan, kode tidak dipublikasikan.' : 'Tautan kode belum tersedia.'));
     }
     modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -1021,7 +1141,7 @@ $('#avatarBtn').addEventListener('click', e => {
       card.style.animationDelay = (i * 80) + 'ms';
       card.tabIndex = 0;
       const thumb = mk('div', 'thumb ' + p.grad);
-      thumb.innerHTML = trHTML(ART[p.art]);
+      thumb.innerHTML = visual(p);
       const body = mk('div', 'p-body');
       const chips = mk('div', 'chips');
       p.stack.slice(0, 4).forEach(s => chips.append(mk('span', '', s)));
@@ -1051,7 +1171,7 @@ $('#avatarBtn').addEventListener('click', e => {
     wrap.hidden = false;
     wrap.append(mk('h4', '', 'Tampilan Aplikasi'));
     wrap.append(mk('p', 'shots-cap muted', 'Klik gambar untuk memperbesar.'));
-    const grid = mk('div', 'shots-grid');
+    const grid = mk('div', 'shots-grid' + (p.portrait ? ' portrait' : ''));
     const base = p.shotsBase || '';
     p.shots.forEach((s, i) => {
       const btn = mk('button', 'shot'); btn.type = 'button';
